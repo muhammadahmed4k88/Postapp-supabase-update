@@ -1,0 +1,327 @@
+body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      padding: 20px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* Navbar */
+.navbar {
+  background: #4a90e2; 
+  color: white;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Logo */
+.navbar .logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* User Info */
+.navbar .user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+#username {
+  font-size: 16px;
+  font-weight: 500;
+  background: rgba(255,255,255,0.2);
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+/* Logout Button */
+.navbar button {
+  background: #ff4d4d;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  transition: 0.3s;
+}
+
+.navbar button:hover {
+  background: #e63939;
+}
+
+
+    h1, h2 {
+      color: #333;
+    }
+
+    form {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+      margin-bottom: 30px;
+    }
+
+    input[type="text"],
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: #007bff;
+      color: white;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    #status {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .post-card {
+      background: #ffffff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .post-card h3 {
+      margin-top: 0;
+      color: #007bff;
+    }
+
+    .post-card small {
+      color: #888;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+
+      button {
+        width: 100%;
+      }
+    }
+
+    .login-btn {
+  background-color: #ffffff;
+  color: #333;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+  border: 2px solid #ffffff;
+}
+
+.login-btn:hover {
+  background-color: #f1f1f1;
+  color: #000;
+}
+/* Container Styling */
+#container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: sans-serif;
+}
+
+/* Heading */
+#container h2 {
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-size: 1.8rem;
+}
+
+/* Input Fields */
+#container input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+#container input:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.2);
+}
+
+/* Button */
+#container button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#container button:hover {
+  background-color: #0056b3;
+}
+.user-name {
+  /* margin-left: auto; */
+  padding: 0 1rem;
+  color: #fff;
+}
+/* Logout Button container */
+#logout-container {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+/* Logout Button */
+#logout-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#logout-btn:hover {
+  background-color: #e60000;
+}
+#toast-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+}
+
+.toast {
+  background: #333;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0;
+  transform: translateX(100%);
+  transition: all 0.4s ease;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.toast.success {
+  background: #28a745;
+}
+
+.toast.error {
+  background: #dc3545;
+}
+.like-btn {
+  background: #e4e6eb;   /* halka grey */
+  border: none;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #050505;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Hover effect */
+.like-btn:hover {
+  background: #d8dadf;
+}
+
+/* Jab like ho jaye */
+.like-btn.liked {
+  background: #1877f2;   /* Facebook blue */
+  color: white;
+  transform: scale(1.05);   /* thoda bada */
+}
+
+/* Click par bounce animation */
+.like-btn:active {
+  transform: scale(0.9);
+}
+
+/* ====== COMMENT SECTION ====== */
+.comments {
+  margin-top: 10px;
+  padding: 8px;
+  border-top: 1px solid #ddd;
+}
+
+.comments input {
+  width: 70%;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+  margin-right: 5px;
+  font-size: 14px;
+}
+
+.comments button {
+  background: #1877f2; /* Facebook blue */
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.comments button:hover {
+  background: #0d65d9;
+}
+
+#comment-list {
+  margin-top: 8px;
+}
+
+#comment-list p {
+  background: #f0f2f5;
+  padding: 6px 10px;
+  border-radius: 15px;
+  margin: 5px 0;
+  font-size: 14px;
+}
